@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: ecomm-app
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+#common JPA setting
+spring.jpa:
+  open-in-view: false
+  properties:
+    hibernate:
+      format_sql: true
